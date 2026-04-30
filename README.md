@@ -88,8 +88,7 @@ hunter_escape_game_v2/
 | H | Hunter | Red agent |
 
 ---
-
-## Sir's Feedback — All Changes Made
+Improved version
 
 | Feedback | Implementation |
 |----------|----------------|
